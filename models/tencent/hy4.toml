@@ -1,0 +1,24 @@
+# https://openrouter.ai/tencent/hy4 (accessed 2026-11-04): released 2026-11-04, text and image input,
+#   1,048,576-token context, 65,536 output tokens, temperature accepted (top_p/top_k not listed).
+# Weights: the Hugging Face repo tencent/Hy4 is not public yet (accessed 2026-11-04).
+schema = 2
+name = "Hy4"
+description = "Tencent's official Hy4 release, improving on Hy4 preview for agentic coding, tool use and long-horizon productivity tasks"
+family = "Hy"
+open_weights = false
+release_date = "2026-11-04"
+
+[modalities]
+input = ["text", "image"]
+output = ["text"]
+
+[capabilities]
+tools = { supported = true }
+reasoning = { supported = true }
+temperature = true
+top_p = false
+top_k = false
+
+[limit]
+context = 1_048_576
+output = 65_536
